@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Transcript - Serial 4</title>
+<style>
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 20px;
+    font-size: 12px;
+  }
+  .container {
+    max-width: 850px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .grading-table {
+    border-collapse: collapse;
+    font-size: 11px;
+    margin-left: auto;
+    margin-bottom: 5px;
+    text-align: center;
+  }
+  .grading-table th, .grading-table td {
+    border: 1px solid #333;
+    padding: 2px 6px;
+  }
+  .header-title {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .header-title h2 {
+    color: #b22222;
+    font-size: 14px;
+    text-decoration: underline;
+    margin: 0 0 4px 0;
+    font-weight: bold;
+  }
+  .header-title h3 {
+    color: #000080;
+    font-size: 13px;
+    margin: 0;
+    font-weight: bold;
+  }
+  .student-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    font-size: 12px;
+  }
+  .student-info td {
+    padding: 3px 5px;
+    vertical-align: top;
+  }
+  .student-info td.label {
+    width: 13%;
+  }
+  .student-info td.val {
+    width: 37%;
+    border-bottom: 1px dotted #999;
+  }
+  .marks-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 11.5px;
+    margin-bottom: 8px;
+  }
+  .marks-table th, .marks-table td {
+    border: 1px solid #333;
+    padding: 5px 4px;
+  }
+  .marks-table th {
+    font-weight: bold;
+    background-color: #f9f9f9;
+  }
+  .marks-table td.subject-name {
+    text-align: left;
+    padding-left: 8px;
+  }
+  .bold-row td {
+    font-weight: bold;
+  }
+  .merit-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 11.5px;
+  }
+  .merit-table th, .merit-table td {
+    border: 1px solid #333;
+    padding: 5px;
+  }
+  .merit-table th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Grading Scale Top Right -->
+  <table class="grading-table">
+    <thead>
+      <tr>
+        <th>Marks</th>
+        <th>Grade</th>
+        <th>Point</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>80-100</td><td>A+</td><td>5</td></tr>
+      <tr><td>70-79</td><td>A</td><td>4</td></tr>
+      <tr><td>60-69</td><td>A-</td><td>3.5</td></tr>
+      <tr><td>50-59</td><td>B</td><td>3</td></tr>
+      <tr><td>40-49</td><td>C</td><td>2</td></tr>
+      <tr><td>33-39</td><td>D</td><td>1</td></tr>
+      <tr><td>0-32</td><td>F</td><td>0</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Title -->
+  <div class="header-title">
+    <h2>ACADEMIC TRANSCRIPT</h2>
+    <h3>PRE-TEST EXAM - 2026</h3>
+  </div>
+
+  <!-- Student Details -->
+  <table class="student-info">
+    <tr>
+      <td class="label">Name</td>
+      <td class="val">: Tanvir Ahmed</td>
+      <td class="label">Department</td>
+      <td class="val">: Humanities</td>
+    </tr>
+    <tr>
+      <td class="label">Class</td>
+      <td class="val">: XI-XII , Day</td>
+      <td class="label">Session</td>
+      <td class="val">: 2025-2026</td>
+    </tr>
+    <tr>
+      <td class="label">Roll No</td>
+      <td class="val">: 25610</td>
+      <td class="label">Section</td>
+      <td class="val">: 2nd Year</td>
+    </tr>
+  </table>
+
+  <!-- Main Marks Table -->
+  <table class="marks-table">
+    <thead>
+      <tr>
+        <th rowspan="2" style="width: 28%;">Name of subject</th>
+        <th rowspan="2" style="width: 9%;">Full Marks</th>
+        <th colspan="4">Pre-Test Exam - 2026</th>
+        <th rowspan="2" style="width: 8%;">Total Marks</th>
+        <th rowspan="2" style="width: 8%;">Highest Marks</th>
+        <th rowspan="2" style="width: 8%;">Total Marks Sum</th>
+        <th rowspan="2" style="width: 7%;">Letter Grade</th>
+        <th rowspan="2" style="width: 7%;">GPA</th>
+      </tr>
+      <tr>
+        <th style="width: 6%;">CQ</th>
+        <th style="width: 6%;">MCQ</th>
+        <th style="width: 7%;">Practical</th>
+        <th style="width: 6%;">Conv. Marks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="subject-name">Bangla 2nd Part</td>
+        <td>100</td>
+        <td>65</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>65</td>
+        <td>76</td>
+        <td>65</td>
+        <td>A-</td>
+        <td>3.5</td>
+      </tr>
+      <tr>
+        <td class="subject-name">English 2nd Part</td>
+        <td>100</td>
+        <td>54</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>54</td>
+        <td>68</td>
+        <td>54</td>
+        <td>B</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td class="subject-name">ICT</td>
+        <td>100</td>
+        <td>28</td>
+        <td>14</td>
+        <td>18</td>
+        <td>-</td>
+        <td>60</td>
+        <td>90</td>
+        <td>60</td>
+        <td>A-</td>
+        <td>3.5</td>
+      </tr>
+      <tr>
+        <td class="subject-name">Economics 2nd Part</td>
+        <td>100</td>
+        <td>38</td>
+        <td>16</td>
+        <td>-</td>
+        <td>-</td>
+        <td>54</td>
+        <td>87</td>
+        <td>54</td>
+        <td>B</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td class="subject-name">History 2nd Part</td>
+        <td>100</td>
+        <td>44</td>
+        <td>18</td>
+        <td>-</td>
+        <td>-</td>
+        <td>62</td>
+        <td>76</td>
+        <td>62</td>
+        <td>A-</td>
+        <td>3.5</td>
+      </tr>
+      <tr>
+        <td class="subject-name">Geography 2nd Part</td>
+        <td>100</td>
+        <td>30</td>
+        <td>17</td>
+        <td>20</td>
+        <td>-</td>
+        <td>67</td>
+        <td>84</td>
+        <td>67</td>
+        <td>A-</td>
+        <td>3.5</td>
+      </tr>
+      <tr>
+        <td class="subject-name">Islamic Studies 2nd Part[4th]</td>
+        <td>100</td>
+        <td>48</td>
+        <td>24</td>
+        <td>-</td>
+        <td>-</td>
+        <td>72</td>
+        <td>92</td>
+        <td>72</td>
+        <td>A</td>
+        <td>4</td>
+      </tr>
+      <tr class="bold-row">
+        <td>Total Marks</td>
+        <td>700</td>
+        <td colspan="4">Obtained Marks &amp; GPA</td>
+        <td>434</td>
+        <td>-</td>
+        <td>-</td>
+        <td>A-</td>
+        <td>3.67</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Merit Position Table -->
+  <table class="merit-table">
+    <thead>
+      <tr>
+        <th style="width: 34%;">Merit Position In Education Level</th>
+        <th style="width: 33%;">Merit Position In Class</th>
+        <th style="width: 33%;">Merit Position In Section</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>42</td>
+        <td>18</td>
+        <td>18</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
